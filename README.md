@@ -1,7 +1,5 @@
 # AsyncImageExample
-An example project for [AsyncImage. Loading images in SwiftUI](https://artemnovichkov.com/blog/async-image) article.
-
-[![Build](https://github.com/artemnovichkov/AsyncImageExample/actions/workflows/build.yml/badge.svg)](https://github.com/artemnovichkov/AsyncImageExample/actions/workflows/build.yml)
+An example project for [AsyncImage. Loading images in SwiftUI](https://artemnovichkov.com/blog/async-image) blog post.
 
 <p align="center"/>
   <img src=".github/example.png"/>
@@ -9,7 +7,7 @@ An example project for [AsyncImage. Loading images in SwiftUI](https://artemnovi
 
 ## Author
 
-Artem Novichkov, https://www.artemnovichkov.com/about
+Artem Novichkov, https://www.artemnovichkov.com/
 
 ## License
 
